@@ -1,6 +1,7 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState } from 'react';
+import { useFormStatus } from 'react-dom';
 import { getAIAnswer } from './actions';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
@@ -25,7 +26,7 @@ function SubmitButton() {
 }
 
 export default function ExpertQAPage() {
-  const [state, formAction] = useFormState(getAIAnswer, initialState);
+  const [state, formAction] = useActionState(getAIAnswer, initialState);
 
   return (
     <div className="container mx-auto max-w-3xl p-4 pt-6 md:p-8">
