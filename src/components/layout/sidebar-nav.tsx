@@ -69,15 +69,16 @@ export function SidebarNav() {
     <SidebarMenu className="px-4">
       {links.map((link) => (
         <SidebarMenuItem key={link.href}>
-          <SidebarMenuButton
-            as={Link}
-            href={link.href}
-            isActive={pathname === link.href}
-            tooltip={link.label}
-          >
-            {link.icon}
-            <span className="truncate">{link.label}</span>
-          </SidebarMenuButton>
+          <Link href={link.href} passHref legacyBehavior>
+            <SidebarMenuButton
+              as="a"
+              isActive={pathname === link.href}
+              tooltip={link.label}
+            >
+              {link.icon}
+              <span className="truncate">{link.label}</span>
+            </SidebarMenuButton>
+          </Link>
         </SidebarMenuItem>
       ))}
     </SidebarMenu>
