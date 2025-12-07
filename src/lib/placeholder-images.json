@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "avatar1",
+      "description": "Farmer avatar 1",
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjUwMjYxNTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar2",
+      "description": "Farmer avatar 2",
+      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBmYWNlfGVufDB8fHx8MTc2NTA1NTEyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person face"
+    },
+    {
+      "id": "avatar3",
+      "description": "Farmer avatar 3",
+      "imageUrl": "https://images.unsplash.com/photo-1665281875409-805601db83d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYXJtZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjUwNjk4Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farmer portrait"
+    },
+    {
+      "id": "agronomist1",
+      "description": "Agronomist avatar 1",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjUwMjE2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "agronomist2",
+      "description": "Agronomist avatar 2",
+      "imageUrl": "https://images.unsplash.com/photo-1641893588018-b958a5845cab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzY2llbnRpc3QlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjUwNTMyMDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scientist portrait"
+    },
+    {
+      "id": "diseased-leaf-1",
+      "description": "Diseased plant leaf",
+      "imageUrl": "https://images.unsplash.com/photo-1692481060581-98c224124f12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGFudCUyMGRpc2Vhc2V8ZW58MHx8fHwxNzY1MDQ3MzI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "plant disease"
+    },
+    {
+      "id": "healthy-crop-1",
+      "description": "Healthy crop field",
+      "imageUrl": "https://images.unsplash.com/photo-1551810080-3eb3be72d3f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb3JuJTIwZmllbGR8ZW58MHx8fHwxNzY0OTg2NzU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corn field"
+    },
+    {
+      "id": "article-thumb-1",
+      "description": "Thumbnail for soil health article",
+      "imageUrl": "https://images.unsplash.com/photo-1620675506518-3df066bb2b30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzb2lsJTIwaGFuZHN8ZW58MHx8fHwxNzY1MDIxNjQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soil hands"
+    },
+    {
+      "id": "article-thumb-2",
+      "description": "Thumbnail for pest management article",
+      "imageUrl": "https://images.unsplash.com/photo-1754054434811-148bd1c50997?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxpbnNlY3QlMjBsZWFmfGVufDB8fHx8MTc2NTA1MzI3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "insect leaf"
+    },
+    {
+      "id": "article-thumb-3",
+      "description": "Thumbnail for irrigation article",
+      "imageUrl": "https://images.unsplash.com/photo-1598041309853-c92be66ec379?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3YXRlciUyMHNwcmlua2xlcnxlbnwwfHx8fDE3NjUwNzMzODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "water sprinkler"
+    }
+  ]
 }
